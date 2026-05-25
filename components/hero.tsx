@@ -5,7 +5,6 @@ import { motion } from "framer-motion";
 export default function Hero() {
   return (
     <section className="relative overflow-hidden pt-28 pb-20">
-      {/* Background Gradient */}
       <div className="absolute inset-0 bg-gradient-to-br from-orange-100 via-[#fff8ee] to-yellow-50 -z-10" />
 
       {/* Decorative Blur */}
@@ -14,7 +13,6 @@ export default function Hero() {
 
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
-          {/* Left Content */}
           <motion.div
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
@@ -35,7 +33,6 @@ export default function Hero() {
               meaningful social impact.
             </p>
 
-            {/* CTA Buttons */}
             <div className="mt-8 flex flex-col sm:flex-row gap-4">
               <button className="bg-orange-500 hover:bg-orange-600 text-white px-7 py-3 rounded-full font-medium transition active:scale-95">
                 Explore Campaigns
@@ -46,7 +43,6 @@ export default function Hero() {
               </button>
             </div>
 
-            {/* Stats */}
             <div className="mt-12 grid grid-cols-3 gap-6">
               <div>
                 <h3 className="text-3xl font-bold text-gray-900">10K+</h3>
@@ -65,7 +61,6 @@ export default function Hero() {
             </div>
           </motion.div>
 
-          {/* Right Image */}
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -80,7 +75,6 @@ export default function Hero() {
               />
             </div>
 
-            {/* Floating Card */}
             <div className="absolute -bottom-6 -left-6 bg-white shadow-xl rounded-2xl p-5 w-64">
               <p className="text-sm text-gray-500">Monthly Donations</p>
 

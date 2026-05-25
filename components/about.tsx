@@ -48,7 +48,6 @@ export default function About() {
               />
             </div>
 
-            {/* Floating Badge */}
             <div className="absolute top-6 right-6 bg-white shadow-lg rounded-2xl px-5 py-4">
               <p className="text-sm text-gray-500">Community Support</p>
 
@@ -56,7 +55,6 @@ export default function About() {
             </div>
           </motion.div>
 
-          {/* Right Content */}
           <motion.div
             initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}

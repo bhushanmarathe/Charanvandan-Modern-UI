@@ -58,7 +58,6 @@ export default function Campaigns() {
           </p>
         </div>
 
-        {/* Cards */}
         <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {campaigns.map((campaign, index) => (
             <motion.div
@@ -69,7 +68,6 @@ export default function Campaigns() {
               viewport={{ once: true }}
               className="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition duration-300"
             >
-              {/* Image */}
               <div className="overflow-hidden">
                 <img
                   src={campaign.image}
@@ -78,7 +76,6 @@ export default function Campaigns() {
                 />
               </div>
 
-              {/* Content */}
               <div className="p-6">
                 <h3 className="text-2xl font-bold text-gray-900">
                   {campaign.title}
@@ -88,7 +85,6 @@ export default function Campaigns() {
                   {campaign.description}
                 </p>
 
-                {/* Progress */}
                 <div className="mt-6">
                   <div className="flex justify-between text-sm text-gray-600 mb-2">
                     <span>Raised: {campaign.raised}</span>
@@ -103,7 +99,6 @@ export default function Campaigns() {
                   </div>
                 </div>
 
-                {/* Button */}
                 <button className="mt-6 w-full bg-orange-500 hover:bg-orange-600 text-white py-3 rounded-xl font-medium transition active:scale-95">
                   Support Campaign
                 </button>

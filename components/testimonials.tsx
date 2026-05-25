@@ -49,7 +49,6 @@ export default function Testimonials() {
           </p>
         </div>
 
-        {/* Cards */}
         <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
             <motion.div
@@ -63,12 +62,10 @@ export default function Testimonials() {
               viewport={{ once: true }}
               className="bg-[#fffaf5] border border-orange-100 rounded-3xl p-8 hover:shadow-xl transition"
             >
-              {/* Quote */}
               <p className="text-gray-600 leading-relaxed text-lg">
                 “{testimonial.quote}”
               </p>
 
-              {/* User */}
               <div className="mt-8 flex items-center gap-4">
                 <img
                   src={testimonial.image}

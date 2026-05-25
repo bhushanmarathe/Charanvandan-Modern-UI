@@ -32,12 +32,10 @@ export default function Impact() {
       id="impact"
       className="py-20 sm:py-24 lg:py-28 bg-gradient-to-br from-orange-500 to-orange-600 text-white relative overflow-hidden scroll-mt-24"
     >
-      {/* Decorative Blur */}
       <div className="absolute top-0 left-0 w-96 h-96 bg-orange-300/20 rounded-full blur-3xl" />
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-yellow-200/20 rounded-full blur-3xl" />
 
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 relative z-10">
-        {/* Heading */}
         <div className="text-center max-w-3xl mx-auto">
           <p className="uppercase tracking-widest text-orange-100 font-semibold">
             Our Impact
@@ -54,7 +52,6 @@ export default function Impact() {
           </p>
         </div>
 
-        {/* Stats Grid */}
         <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {stats.map((stat, index) => {
             const Icon = stat.icon;

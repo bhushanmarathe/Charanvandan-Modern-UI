@@ -19,12 +19,10 @@ export default function Navbar() {
     <header className="fixed top-0 left-0 w-full z-50 bg-[#fff8ee]/90 backdrop-blur-md border-b border-orange-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
         <div className="flex items-center justify-between h-20 text-sm sm:text-base">
-          {/* Logo */}
           <Link href="/" className="text-2xl font-bold text-orange-500">
             CharanVandan
           </Link>
 
-          {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-8">
             {navItems.map((item) => (
               <a
@@ -41,7 +39,6 @@ export default function Navbar() {
             </button>
           </nav>
 
-          {/* Mobile Menu Button */}
           <button
             onClick={() => setOpen(!open)}
             className="md:hidden text-gray-700 active:scale-95"
@@ -51,7 +48,6 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Menu */}
       {open && (
         <div className="md:hidden bg-[#fff8ee] border-t border-orange-100">
           <div className="flex flex-col px-4 py-4 space-y-4">
