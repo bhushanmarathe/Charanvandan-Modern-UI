@@ -7,7 +7,7 @@ A modern, responsive landing page inspired by the CharanVandan platform, redesig
 Add your deployed URL here:
 
 ```bash
-https://your-vercel-link.vercel.app
+https://charanvandan-modern-ui.vercel.app/
 ```
 
 ---
@@ -17,7 +17,7 @@ https://your-vercel-link.vercel.app
 Add your repository link here:
 
 ```bash
-https://github.com/your-username/charanvandan-modern-ui
+https://github.com/bhushanmarathe/Charanvandan-Modern-UI
 ```
 
 ---
